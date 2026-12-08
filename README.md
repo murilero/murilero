@@ -22,3 +22,7 @@
 
 ---
 ✨ Este README foi pensado para **recrutadores**, destacando minhas habilidades técnicas e projetos aplicados.
+
+<img align='center' src="https://https://github.com/murilero/murilero/blob/main/octocat-1796735921772.png" width="215">
+
+
